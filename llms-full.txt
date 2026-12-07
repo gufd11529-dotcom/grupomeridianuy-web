@@ -6083,3 +6083,100 @@ Según las preguntas frecuentes del MEF, se puede pedir por expediente ante Adua
 - MEF, Acuerdo Interino de Comercio Mercosur-UE: preguntas frecuentes para la importación: https://www.gub.uy/ministerio-economia-finanzas/comunicacion/noticias/acuerdo-interino-comercio-entre-mercosur-ue-preguntas-frecuentes-para
 - MEF, Acuerdo Mercosur-Unión Europea: https://www.gub.uy/ministerio-economia-finanzas/politicas-y-gestion/acuerdo-mercosur-union-europea
 - Aduanas, documento guía sobre reglas de origen Mercosur-UE (30-4-2026): https://www.aduanas.gub.uy/innovaportal/file/28469/1/documento-guia-sobre-reglas-de-origen-mcs-ue-30-04-26.pdf
+
+---
+
+# Etiqueta RUNAEV en alimentos importados: qué hacer antes del 31 de diciembre de 2026
+
+URL: https://www.grupomeridianuy.com/guias/etiqueta-runaev-alimentos-importados-uruguay-31-diciembre-2026/
+Actualizada: 2026-12-07
+
+Respuesta corta: Según el Congreso de Intendentes, desde el 31 de diciembre de 2026 los rótulos de alimentos envasados deben llevar exclusivamente el número RUNAEV, con la leyenda RUNAEV X/Y/Z. En un producto importado, la Y vale 00. Un documento del RUNAEV de agosto de 2026 permite seguir con el número anterior hasta el vencimiento del registro, así que conviene confirmar tu caso.
+
+## Qué es el RUNAEV y por qué importa en la etiqueta
+
+El RUNAEV es el Registro Único Nacional de Alimentos, Empresas y Vehículos. Lo gestiona el Congreso de Intendentes y, según su página oficial, unificó los procedimientos bromatológicos de las 19 intendencias. Las empresas alimentarias registran ahí sus productos, locales y vehículos, y los trámites se hacen a nombre de la empresa.
+
+Si importás alimentos envasados para vender en Uruguay, cada producto tiene que estar registrado y su rótulo tiene que ser coherente con ese registro. Por eso el número que aparece en el envase no es un detalle: es la forma en que el producto queda identificado ante las oficinas bromatológicas.
+
+## El plazo del 31 de diciembre de 2026
+
+Las preguntas frecuentes del RUNAEV dicen que hasta diciembre de 2026 las empresas pueden seguir usando, en los rótulos de productos envasados, el número de registro que les dio antes la intendencia. A partir del 31 de diciembre de 2026, los rótulos deben llevar exclusivamente el número RUNAEV que corresponda. Al hacer un trámite nuevo, los números de producto pasan al formato nuevo.
+
+Hay un matiz que conviene conocer. El documento oficial «Documentación para registro de productos» (versión 7, vigencia agosto 2026) indica que las empresas quedan autorizadas a seguir usando el número bromatológico anterior hasta el vencimiento de ese registro. Las dos indicaciones no dicen exactamente lo mismo, y no encontramos una resolución de 2026 que las concilie ni que prorrogue o confirme la fecha. Antes de imprimir etiquetas o cerrar un pedido, preguntale a la Mesa de Ayuda del RUNAEV o a tu despachante cuál se aplica a tu producto.
+
+## Cómo se arma la leyenda RUNAEV X/Y/Z
+
+Según el documento del RUNAEV, el producto registrado tiene que incluir en el rótulo la leyenda «RUNAEV X/Y/Z». Cada letra tiene un significado:
+
+Parte | Qué es | 
+
+X | El número de la empresa registrada en el RUNAEV | 
+
+Y | El número del local donde se elabora o fracciona el producto. Para productos importados y elaborados a façon, el valor es 00 | 
+
+Z | El número de producto, elegido por la empresa | 
+
+Fuente: RUNAEV, Documentación para registro de productos, versión 7 (vigencia agosto 2026).
+
+Si usás una etiqueta adicional pegada sobre el envase original, el mismo documento pide presentar el rótulo original bien visible y el rótulo con la etiqueta adherida, tal como se va a vender, en un único archivo PDF.
+
+## Qué pide el registro de un producto importado
+
+La ficha oficial indica que el trámite se hace en línea en app.runaev.gub.uy, con una cuenta gub.uy u otra identidad electrónica, y que los productos importados se registran en el departamento donde quedan depositados. Los documentos básicos son una memoria descriptiva firmada por el representante técnico, el diseño del rótulo y una declaración escrita del titular o representante legal y del representante técnico. El registro vale hasta 5 años.
+
+Para productos importados, el documento del RUNAEV suma:
+
+- Un certificado de libre venta de la autoridad sanitaria del país de origen (CLV, o su equivalente), legalizado o apostillado, que certifique que el alimento está habilitado, es de libre venta y es apto para consumo humano allá.
+
+- La memoria descriptiva, el rótulo y el CLV traducidos al español por traductor público, cuando corresponda.
+
+- Cuando corresponda, autorizaciones o registros del país de origen y la habilitación de la planta elaboradora. Por ejemplo, si los datos de la planta no figuran en el CLV, se pide la habilitación apostillada.
+
+- Planilla de rotulado frontal del Ministerio de Salud Pública si el producto aplica descuentos de azúcares o grasas, para calcular los octógonos.
+
+Hay requisitos extra para casos puntuales (libre de gluten, edulcorantes no nutritivos, productos de origen animal), así que mirá el documento completo antes de empezar.
+
+## Si ya tenés el producto registrado
+
+El documento del RUNAEV aclara que si una empresa decide usar la numeración nueva antes del vencimiento de su registro, eso se considera una modificación del rótulo y requiere el trámite de renovación con modificación. Según la ficha oficial, ese trámite renueva el período de habilitación y permite cambiar ciertas especificaciones, pero no se puede modificar la clasificación, el local de elaboración, el país de origen ni la marca.
+
+Las fichas de registro de producto y de renovación con modificación indican un costo de 5 U.R., tomando como referencia el valor de la U.R. de enero de cada año, y aclaran que puede variar si hay precios promocionales o regímenes especiales. Es un arancel del Estado, no de tu despachante.
+
+## Qué revisar antes de tu próximo pedido
+
+- Fijate qué número lleva hoy el rótulo de cada producto y cuándo vence ese registro.
+
+- Consultá a la Mesa de Ayuda del RUNAEV o a tu despachante si, para tu caso, rige el 31 de diciembre o el vencimiento del registro.
+
+- Pedile al proveedor que el rótulo, o la etiqueta adicional, lleve la leyenda RUNAEV X/Y/Z con la Y en 00.
+
+- Si hace falta cambiar el rótulo, hacelo con renovación con modificación y no imprimas etiquetas antes de tener claro el número.
+
+- Reuní el CLV apostillado y las traducciones antes de cargar el trámite.
+
+Más sobre el resto del camino en la guía de importar alimentos a Uruguay. Para estimar impuestos, usá la calculadora.
+
+## Preguntas frecuentes
+
+**¿Qué es el número RUNAEV en una etiqueta?**
+Es la leyenda RUNAEV X/Y/Z que identifica un producto registrado: X es el número de la empresa, Y el del local donde se elabora o fracciona (00 si es importado) y Z el número del producto.
+
+**¿Qué pasa el 31 de diciembre de 2026?**
+Según el Congreso de Intendentes, desde esa fecha los rótulos de alimentos envasados deben llevar exclusivamente el número RUNAEV. Un documento del RUNAEV de agosto de 2026 permite usar el número anterior hasta el vencimiento del registro, así que confirmalo para tu producto.
+
+**¿Qué número va en un producto importado?**
+La leyenda lleva 00 en el segundo valor, que corresponde al local de elaboración, porque el producto no se elabora ni fracciona en Uruguay.
+
+**¿Hay que traducir los documentos del exterior?**
+Según el RUNAEV, la memoria descriptiva, el rótulo y el CLV se presentan traducidos al español por traductor público cuando corresponda, y el CLV debe estar legalizado o apostillado.
+
+**¿Cuánto dura el registro de un producto?**
+Según la ficha oficial, hasta 5 años. Al vencer hay que renovarlo.
+
+## Fuentes
+
+- Congreso de Intendentes, preguntas frecuentes del RUNAEV: https://www.gub.uy/congreso-intendentes/politicas-y-gestion/preguntas-frecuentes-sobre-registro-unico-nacional-alimentos-empresas-vehiculos
+- RUNAEV, Documentación para registro de productos, versión 7 (vigencia agosto 2026): https://www.gub.uy/tramites/sites/catalogo-tramites/files/2026-10/DocuProdRUNAEV-7%20%28Documentaci%C3%B3n%20para%20Registro%20de%20Productos%29.pdf
+- gub.uy, registro de producto en el RUNAEV (ficha actualizada el 16-10-2026): https://www.gub.uy/tramites/registro-producto-runaev
+- gub.uy, renovación con modificación en el RUNAEV (ficha actualizada el 18-6-2026): https://www.gub.uy/tramites/renovacion-modificacion-runaev
